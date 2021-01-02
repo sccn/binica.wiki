@@ -34,7 +34,8 @@ weights and sphere matrices such that (under Matlab)
 
 The "xxx" stem in the output files may be specified within the input .sc
 parameter file. See the sample .sc file for arguments and the EEG/ICA
-toolbox tutorial for more details.
+toolbox tutorial for more details. Most of the links below are FTP so make
+sure your browser does not block FTP.
 
 - [Linux version (works under Red Hat 7 or
 8)](ftp://sccn.ucsd.edu/pub/binica/ica_linux.tar.gz). See also OSX
