@@ -14,11 +14,11 @@ the PCA dimension-reduction and compiled the linux and free_bsd
 versions.
 
 Use: To use the function, call with a ".sc" file argument. For
-individual applications, copy and modify the sample script "ica.sc".m.
+individual applications, copy and modify the sample script "ica.sc"
 Under UNIX or DOS command line
 
-``` matlab
-% ica \< myversion.sc
+```
+ica < myversion.sc
 ```
 Be sure that the directory that you store the binary file in is in your
 search path. e.g., In Unix/Linux add this directory to your root .cshrc
@@ -28,12 +28,12 @@ Outputs: Ica creates two files, "xxx.wts" and "xxx.sph" containing
 weights and sphere matrices such that (under Matlab)
 
 ``` matlab
->> ICA_activations = wts \* sph \* data;
+>> ICA_activations = wts * sph * data;
 ```
 
 
 The "xxx" stem in the output files may be specified within the input .sc
-parameter file. See the sample .sc file for arguments, and the EEG/ICA
+parameter file. See the sample .sc file for arguments and the EEG/ICA
 toolbox tutorial for more details.
 
 - [Linux version (works under Red Hat 7 or
@@ -59,7 +59,7 @@ windows architectures (i.e. 32 bit/ AMD).
 To use one of these programs from within Matlab (and EEGLAB)
 
 - download the file and place them in the functions/support_files of
-the eeglab directory (you may create a subfolder for them or uncompress
+the EEGLAB directory (you may create a subfolder for them or uncompress
 them in the function subfolder).
 - edit the
 [icadefs.m](http://sccn.ucsd.edu/eeglab/locatefile.php?file=icadefs.m)
@@ -80,9 +80,7 @@ EEG = pop_runica(EEG,'icatype','binica', 'extended',1,'interupt','on');
 
 Older version of the ICA binary are available below (these versions are
 not compatible with the Matlab
-[binica.m](http://sccn.ucsd.edu/eeglab/locatefile.php?file=binica.m)
-function and <b>cannot be used directly in Matlab or from EEGLAB</b>
-(although see { {Bug\|1604} }); The ica.sc text configuration file
+[binica.m](http://sccn.ucsd.edu/eeglab/locatefile.php?file=binica.m). The ica.sc text configuration file
 ([sample here](ftp://sccn.ucsd.edu/pub/binica/ica_bsd/ica.sc))in the
 archive must be edited manually). [SGI Unix (older
 version)](ftp://sccn.ucsd.edu/pub/binica/ica_sgi.tar.gz) [Sun Unix
@@ -104,7 +102,7 @@ most Unix machines. The binary above for Mac OSX also contains a make
 file for Mac OSX. Some recommendation below:
 
 - if you uncompress using winzip, deactivate the "tar smart CR/LF"
-option in winzip in the menu Option → configuation tab Miscellaneous
+option in winzip in the menu Option → configuration tab Miscellaneous
 - recompile BLAS (folder CLABPACK\\BLAS)
 - recompile LABPACK (CLABPACK folder)
 For 2 and 3 it is actually better if you find on the Internet the latest
@@ -121,6 +119,7 @@ Anthony J. Bell, Tzyy-Ping Jung and Terrence J. Sejnowski, Independent
 component analysis of electroencephalographic data In: D. Touretzky, M.
 Mozer and M. Hasselmo (Eds). Advances in Neural Information Processing
 Systems 8:145-151 (1996)."
+
 The README file embedded in the compressed archive also contains
 additional details. We would advise to use the GNU C compiler since the
 Makefiles should be compatible with it. Please when you have succeeded
@@ -133,12 +132,7 @@ binary files distributed here) should contact the Salk Institute patent
 office.
 
 **Code provided for convenience:** This code is not supported and this
-page is provided for convenience only. If you want to add more
-documentation (readme file etc...) and guidelines for users or want to
-set up a project under sourceforge to support development and
-maintenance of BINICA, please feel free to do so. We will not answer
-questions regarding the compilation of this code. - Arnaud Delorme,
-November 21, 2007.
+page is provided for convenience only.
 
 Cuda version
 ------------
