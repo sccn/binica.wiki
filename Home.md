@@ -50,8 +50,7 @@ compile (April 2016)](/media:linux.zip "wikilink")
 
 - [Mac OSX Intel](/Media:Binica_mac_intel.zip "wikilink") (Recompiled
 by [Grega
-Repovš](http://psy.ff.uni-lj.si/Osnova/faculty.php?tname=grepovs) in
-2009)
+Repovš](http://psy.ff.uni-lj.si/Osnova/faculty.php?tname=grepovs) in 2009)
 
 - [Win x64 Intel](/media:binica.zip "wikilink"), Windows: (Recompiled
 by Ernest Pedapati and Ellen Russo) the source code should compile on
