@@ -34,16 +34,15 @@ weights and sphere matrices such that (under Matlab)
 
 The "xxx" stem in the output files may be specified within the input .sc
 parameter file. See the sample .sc file for arguments and the EEG/ICA
-toolbox tutorial for more details. Most of the links below are FTP so make
-sure your browser does not block FTP.
+toolbox tutorial for more details.
 
 - [Linux version (works under Red Hat 7 or
-8)](ftp://sccn.ucsd.edu/pub/binica/ica_linux.tar.gz). See also OSX
+8)](https://sccn.ucsd.edu/download/binica/ica_linux.tar.gz). See also OSX
 compiled version with GCC below.
 
-- [FreeBSD 4.0](ftp://sccn.ucsd.edu/pub/binica/ica_bsd.tar.gz)
+- [FreeBSD 4.0](https://sccn.ucsd.edu/download/binica/ica_bsd.tar.gz)
 
-- [Mac OSX PPC](ftp://sccn.ucsd.edu/pub/binica/binica_osx.tgz)
+- [Mac OSX PPC](https://sccn.ucsd.edu/download/binica/binica_osx.tgz)
 (Recompiled by [William
 Beaudot](http://wbeaudot.kybervision.net/main.html) in 2004) or [Recent
 compile (April 2016)](/media:linux.zip "wikilink")
@@ -81,12 +80,12 @@ EEG = pop_runica(EEG,'icatype','binica', 'extended',1,'interupt','on');
 Older version of the ICA binary are available below (these versions are
 not compatible with the Matlab
 [binica.m](http://sccn.ucsd.edu/eeglab/locatefile.php?file=binica.m). The ica.sc text configuration file
-([sample here](ftp://sccn.ucsd.edu/pub/binica/ica_bsd/ica.sc))in the
+([sample here](https://sccn.ucsd.edu/download/binica/ica_bsd/ica.sc))in the
 archive must be edited manually). [SGI Unix (older
-version)](ftp://sccn.ucsd.edu/pub/binica/ica_sgi.tar.gz) [Sun Unix
-(older version)](ftp://sccn.ucsd.edu/pub/binica/ica_sun.tar.gz) [Windows
+version)](https://sccn.ucsd.edu/download/binica/ica_sgi.tar.gz) [Sun Unix
+(older version)](https://sccn.ucsd.edu/download/binica/ica_sun.tar.gz) [Windows
 PC (95, 98, NT, 2000, XP?. older
-version)](ftp://sccn.ucsd.edu/pub/binica/ica_pc.tar.gz)
+version)](https://sccn.ucsd.edu/download/binica/ica_pc.tar.gz)
 
 SOURCE code
 -----------
