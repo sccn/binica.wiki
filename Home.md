@@ -92,7 +92,7 @@ SOURCE code
 
 The [Github repository](https://github.com/sccn/binica) (13Mb) contains
 the source code, and
-[binica_full.zip](ftp://sccn.ucsd.edu/pub/binica/binica_full.zip)
+[binica_full.zip](https://sccn.ucsd.edu/download/binica/binica_full.zip)
 (\~180Mb) source code plus many binaries. This code is distributed under
 the GNU GPL license and may not be used for commercial applications. It
 is copyrighted by the Salk Institute for biological studies and the
