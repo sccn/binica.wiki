@@ -52,7 +52,7 @@ by [Grega
 Repovš](http://psy.ff.uni-lj.si/Osnova/faculty.php?tname=grepovs) in 2009)
 
 - [Windows
-PC (95, 98, NT, 2000, XP?. older
+PC (NT, 2000, older
 version)](https://sccn.ucsd.edu/download/binica/ica_pc.tar.gz). See also source code for [Win x64 Intel](https://sccn.ucsd.edu/download/binica/binica.zip "wikilink"), Windows: (Recompiled
 by Ernest Pedapati and Ellen Russo) source code should compile on recent
 windows architectures.
