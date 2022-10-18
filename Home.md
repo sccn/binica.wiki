@@ -51,9 +51,11 @@ compile (April 2016)](/media:linux.zip "wikilink")
 by [Grega
 Repovš](http://psy.ff.uni-lj.si/Osnova/faculty.php?tname=grepovs) in 2009)
 
-- [Win x64 Intel](https://sccn.ucsd.edu/download/binica/binica.zip "wikilink"), Windows: (Recompiled
-by Ernest Pedapati and Ellen Russo) the source code should compile on
-windows architectures (i.e. 32 bit/ AMD).
+- [Windows
+PC (95, 98, NT, 2000, XP?. older
+version)](https://sccn.ucsd.edu/download/binica/ica_pc.tar.gz). See also source code for [Win x64 Intel](https://sccn.ucsd.edu/download/binica/binica.zip "wikilink"), Windows: (Recompiled
+by Ernest Pedapati and Ellen Russo) source code should compile on recent
+windows architectures.
 
 To use one of these programs from within Matlab (and EEGLAB)
 
@@ -83,9 +85,7 @@ not compatible with the Matlab
 ([sample here](https://sccn.ucsd.edu/download/binica/ica_bsd/ica.sc))in the
 archive must be edited manually). [SGI Unix (older
 version)](https://sccn.ucsd.edu/download/binica/ica_sgi.tar.gz) [Sun Unix
-(older version)](https://sccn.ucsd.edu/download/binica/ica_sun.tar.gz) [Windows
-PC (95, 98, NT, 2000, XP?. older
-version)](https://sccn.ucsd.edu/download/binica/ica_pc.tar.gz)
+(older version)](https://sccn.ucsd.edu/download/binica/ica_sun.tar.gz) 
 
 SOURCE code
 -----------
