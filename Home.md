@@ -43,13 +43,6 @@ compiled version with GCC below.
 - [FreeBSD 4.0](https://sccn.ucsd.edu/download/binica/ica_bsd.tar.gz)
 
 - [Mac OSX PPC](https://sccn.ucsd.edu/download/binica/binica_osx.tgz)
-(Recompiled by [William
-Beaudot](http://wbeaudot.kybervision.net/main.html) in 2004) or [Recent
-compile (April 2016)](/media:linux.zip "wikilink")
-
-- [Mac OSX Intel](https://sccn.ucsd.edu/download/binica/Binica_mac_intel.zip "wikilink") (Recompiled
-by [Grega
-Repovš](http://psy.ff.uni-lj.si/Osnova/faculty.php?tname=grepovs) in 2009)
 
 - [Windows
 PC (NT, 2000, older
